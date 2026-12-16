@@ -1,0 +1,11 @@
+{
+  "node": "C25-mono",
+  "repo": "FacePrintPay/C25-mono",
+  "docker": "Dockerfile",
+  "vercel": "vercel.json",
+  "notebook": "notebooks/C25-mono_aios.ipynb",
+  "canvas": "canvas.html",
+  "sponsorship": "sponsorship.html",
+  "files": 5967,
+  "ts": "2026-12-16T12:58:17Z"
+}
